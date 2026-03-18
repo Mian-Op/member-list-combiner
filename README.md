@@ -14,6 +14,7 @@ pip install pandas
    ```bash
    python run_analysis_GUI.py
    ```
+Or you can just double click the bat fiel
 
 2. **Add your CSV files:**
    - Drag and drop files onto the window
